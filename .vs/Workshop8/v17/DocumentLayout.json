@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\pages\\products.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\pages\\products.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\pages\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\pages\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\pages\\productcard.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\pages\\productcard.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\newfolder\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\newfolder\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\layout\\productlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\layout\\productlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\layout\\productlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\layout\\productlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|c:\\users\\user\\desktop\\last year\\app dev c#\\w8\\coding\\workshop8\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{244C545D-7D99-431B-94E5-E7E6CB2017C6}|Workshop8.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductCard.razor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\ProductCard.razor.cs",
+              "RelativeDocumentMoniker": "Components\\Pages\\ProductCard.razor.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\ProductCard.razor.cs",
+              "RelativeToolTip": "Components\\Pages\\ProductCard.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:39:14.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Products.razor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\Products.razor.cs",
+              "RelativeDocumentMoniker": "Components\\Pages\\Products.razor.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\Products.razor.cs",
+              "RelativeToolTip": "Components\\Pages\\Products.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:34:05.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\NewFolder\\Product.cs",
+              "RelativeDocumentMoniker": "Components\\NewFolder\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\NewFolder\\Product.cs",
+              "RelativeToolTip": "Components\\NewFolder\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:26:45.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductCard.razor",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\ProductCard.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\ProductCard.razor",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\ProductCard.razor",
+              "RelativeToolTip": "Components\\Pages\\ProductCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:24:16.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:16:38.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductLayout.razor.css",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Layout\\ProductLayout.razor.css",
+              "RelativeDocumentMoniker": "Components\\Layout\\ProductLayout.razor.css",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Layout\\ProductLayout.razor.css",
+              "RelativeToolTip": "Components\\Layout\\ProductLayout.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-17T06:15:42.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductLayout.razor",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Layout\\ProductLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\ProductLayout.razor",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Layout\\ProductLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\ProductLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:11:00.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:09:19.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Products.razor",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\Products.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Products.razor",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\Components\\Pages\\Products.razor",
+              "RelativeToolTip": "Components\\Pages\\Products.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:15:24.276Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

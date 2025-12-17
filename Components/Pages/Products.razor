@@ -1,0 +1,22 @@
+@page "/products"
+@layout Workshop8.Components.Layout.ProductLayout
+@using Workshop8.Components.NewFolder
+
+<h2>Products</h2>
+
+<div class="d-flex flex-wrap gap-3">
+    @foreach (var p in ProductsList)
+    {
+        <ProductCard Item="p" />
+    }
+</div>
+@code {
+    private List<Product> ProductsList = new()
+    {
+        new Product { Name="iPhone 15", Price=999m, Likes=120, ImageUrl="https://via.placeholder.com/400x250" },
+        new Product { Name="MacBook Pro", Price=1999m, Likes=95, ImageUrl="https://via.placeholder.com/400x250" },
+        new Product { Name="AirPods Pro", Price=249m, Likes=210, ImageUrl="https://via.placeholder.com/400x250" },
+        new Product { Name="Apple Watch", Price=399m, Likes=180, ImageUrl="https://via.placeholder.com/400x250" },
+        new Product { Name="iPad Air", Price=599m, Likes=160, ImageUrl="https://via.placeholder.com/400x250" }
+    };
+}

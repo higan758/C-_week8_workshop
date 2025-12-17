@@ -1,0 +1,14 @@
+@using Workshop8.Components.NewFolder
+
+<div class="card shadow-sm mb-3" style="width: 18rem;">
+    <img src="@Item.ImageUrl" class="card-img-top" alt="@Item.Name" />
+
+    <div class="card-body">
+        <h5 class="card-title">@Item.Name</h5>
+
+        <div class="card-text">
+            <div><strong>Price:</strong> $@Item.Price</div>
+            <div> @Item.Likes Likes</div>
+        </div>
+    </div>
+</div>

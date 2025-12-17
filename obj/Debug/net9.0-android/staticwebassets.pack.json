@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\obj\\Debug\\net9.0-android\\scopedcss\\bundle\\Workshop8.styles.css",
+      "PackagePath": "staticwebassets\\Workshop8.styles.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\Last year\\App dev c#\\w8\\coding\\Workshop8\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.Workshop8.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.Workshop8.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.build.Workshop8.props",
+      "PackagePath": "build\\Workshop8.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildMultiTargeting.Workshop8.props",
+      "PackagePath": "buildMultiTargeting\\Workshop8.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildTransitive.Workshop8.props",
+      "PackagePath": "buildTransitive\\Workshop8.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
